@@ -11,6 +11,7 @@ class Employee(Person):
     def __init__(self, name, idnumber, salary, post):
         self.salary=salary
         self.post=post
+        Person.__init__(self, name, idnumber)
 
 a = Employee('Rahul', 860117, 200000, 'Intern')
 
